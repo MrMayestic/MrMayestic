@@ -7,13 +7,20 @@ Studying **Applied Computer Science** at AGH University of Science and Technolog
 Open to embedded / C++ internship opportunities — feel free to reach out!
 
 
+## Student Clubs
+
+**Computer Science Students Club "Kernel"**<br>
+*Faculty of Physics and Applied Computer Science*<br>
+**Member** · Participating in hardware and embedded systems projects (ESP32, FPGA).
+
+
 ## Projects
 
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**Rover**](https://github.com/MrMayestic/janus_rover) | WiFi-controlled robot with MJPEG camera streaming, ultrasonic sensors, email alerts with photos | Arduino, ESP32, FreeRTOS |
-| [**Computer Store Tycoon**](https://github.com/MrMayestic/CST-project) | Solo-developed Roblox game — 3+ years of independent architecture design and implementation | Lua, Roblox Studio |
 | [**ImageVault**](https://github.com/MrMayestic/ImageVault) | Steganography app — hides AES-256-GCM encrypted data inside images using LSB encoding. JavaFX GUI | Java, JavaFX, Maven |
+| [**Computer Store Tycoon**](https://github.com/MrMayestic/CST-project) | Solo-developed Roblox game — 3+ years of independent architecture design and implementation | Lua, Roblox Studio |
 
 
 ## Tech Stack
